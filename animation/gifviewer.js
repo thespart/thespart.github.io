@@ -59,12 +59,10 @@ async function showGIF(i) {
 img.onerror = function() {
     gifviewer.src = "./content/" + (latest+1) + ".webp";
 }
-function getImages(amount, format, startfrom) {
+function getImages(format, toadd) {
     const content = [];
 
-    for (let i=startfrom; i<amount+startfrom; i++) {
-        content.push("./content/" + (i+1) + "." + format);
-    }
+    toadd.forEach(el => content.push("./content/" + el + "." + format));
     return content;
 }
 
@@ -92,10 +90,15 @@ function addColumn(content, i) {
     elementli.appendChild(elementimg);
     stuffColumn.appendChild(elementli);
 }
+// GETTING ALL THE FUCKIN GIZ
 const preview = [];
-getImages(kolvostuff-1, "gif", 0).forEach(el => preview.push(el));
-getImages(1, "webp", 21).forEach(el => preview.push(el));
-
+getImages("gif", [1,2,3,4,5,6,7,8,9,10,11,12,13,14,17,19,20,21]).forEach(el => preview.push(el));
+getImages("webp", [15,16,18,22]).forEach(el => preview.push(el));
+preview.sort(function(a,b) {
+    let am = a.match(/(\d+)/)[0];
+    let bm = b.match(/(\d+)/)[0];
+    return am - bm;
+});
 const column = 20;
 const maxPages = Math.ceil(kolvostuff/column)-1;
 // LOADING ALL THE FUCKIN GIZ

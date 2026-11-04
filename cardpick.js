@@ -4,10 +4,31 @@ const timediv = document.querySelector('#pick h2');
 const now = new Date();
 
 const cardsbefore = JSON.parse(localStorage.getItem('cards'));
-let taps = Number(localStorage.getItem('day')?.split(';')[1]) ?? 0;
-let day = Number(localStorage.getItem('day')?.split(';')[0]) ?? 8; // 8 это если чувак никогда
+let cardsforalltime = localStorage.getItem('day')?.split(';')[2] ?? undefined;
+let taps = localStorage.getItem('day')?.split(';')[1] ?? 0;
+let day = localStorage.getItem('day')?.split(';')[0] ?? 8; // 8 это если чувак никогда
 //                                                                до этого не брал
-
+function countCards(cards) {
+    let countedCards;
+    // if user havent ever picked cards
+    if (cardsforalltime === undefined) {
+        countedCards = {};
+        for (const i of RarityList) {
+            countedCards[i.t] = 0;
+        }
+    } else {
+        countedCards = JSON.parse(cardsforalltime);
+    }
+    const cardsfortoday = [];
+    for (let i in cards) {
+        cardsfortoday.push(cards[i].rarity.t);
+    }
+    for (const i of cardsfortoday) {
+        countedCards[i] = countedCards[i] ? countedCards[i] + 1 : 1;
+    }
+    cardsforalltime = JSON.stringify(countedCards);
+    return countedCards;
+}
 const formateTime = (h, m, s) => {
     return `${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
 }
@@ -48,12 +69,12 @@ class Card {
 // 6 = 0.4 - 0.3 = 0.1
 // 7 = 0.3 - 0 = 0.3
 const RarityList = [
-    {t: 'zombe', d: "he dislikes disco", s: '/content/1.webp', r: 0.8, c: '#718f65'},
-    {t: 'roget', d: 'smile', s: '/content/7.webp', r: 0.6, c: '#6799c2'},
-    {t: 'big rock', d: "socalled 'mountain'", s: '/content/2.webp', r: 0.3, c: '#65868f'},
-    {t: 'box', d: "literally box, but with face. ok", s: '/content/3.webp', r: 0.1, c: '#8f6565'},
-    {t: 'deamond', d: "sick", s: '/content/4.webp', r: 0.05, c: '#4d1c57'},
-    {t: 'think', d: "inspired by madness combat", s: '/content/5.webp', r: 0.1, c: '#e3e3e3'},
+    {t: 'zombe', d: "he dislikes disco", s: '/content/1.webp', r: 0.7, c: '#718f65'},
+    {t: 'roget', d: 'smile', s: '/content/7.webp', r: 0.5, c: '#6799c2'},
+    {t: 'big rock', d: "socalled 'mountain'", s: '/content/2.webp', r: 0.2, c: '#65868f'},
+    {t: 'box', d: "literally box, but with face. ok", s: '/content/3.webp', r: 0.08, c: '#8f6565'},
+    {t: 'deamond', d: "sick", s: '/content/4.webp', r: 0.04, c: '#4d1c57'},
+    {t: 'think', d: "inspired by madness combat", s: '/content/5.webp', r: 0.002, c: '#e3e3e3'},
     {t: 'malevich', d:"inspirational", s: '/content/6.webp', r: 0, c: '#101010'},
 ]
 function loadbefore() {
@@ -85,6 +106,7 @@ function init() {
             }, 500);
         }, i*200);
     }
+    console.log(countCards(cards));
     return cards;
 }
 function applyRarity() {
@@ -145,7 +167,7 @@ if (day != now.getDay()) {
     document.querySelector('#pick button').addEventListener('click', () => {
         taps++;
         localStorage.setItem('cards', JSON.stringify(init()));
-        localStorage.setItem('day', `${now.getDay()};${taps}`);
+        localStorage.setItem('day', `${now.getDay()};${taps};${cardsforalltime}`);
         document.querySelector('#pick button').style.display = 'none';
     })
 

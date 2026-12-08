@@ -276,7 +276,7 @@ body main #rightpart #about {
 }
 #event {
     height: 200px;
-    background: radial-gradient(rgb(154, 201, 160) 10%, rgb(55, 71, 57)) ;
+    background: radial-gradient(rgb(154, 201, 160) 10%, rgb(55, 71, 57));
     border: #ffdd46 solid 2px;
     border-top: none;
     box-shadow: 0 5px 5px rgba(0, 0, 0, 0.25);
@@ -288,9 +288,6 @@ body main #rightpart #about {
         top: 50%;
         height: 100%;
         position: absolute;
-        &:hover {
-            background-color: rgba(0, 0, 0, 0.301);
-        }
     }
     & h1 {
         user-select: none;
@@ -307,26 +304,6 @@ body main #rightpart #about {
     & h1:nth-child(2) {
         font-size: 40px;
         height: 10px;
-    }
-    & img {
-        position: absolute;
-        z-index: 10;
-        user-select: none;
-        pointer-events: none;
-    }
-    & img[src='content/stars.svg']:nth-child(1) {
-        left: -10px;
-        top: -20px;
-    }
-    & img[src='content/stars.svg']:nth-child(2) {
-        right: -10px;
-        top: -20px;
-        transform: scaleX(-1);
-    }
-    & img[src='content/ramkla.svg'] {
-        transform: translate(-50%, 0) scaleX(3) scaleY(3);
-        left: 50%;
-        bottom: -30px;
     }
 }
 main > #about {

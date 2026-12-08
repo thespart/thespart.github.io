@@ -8,8 +8,15 @@ let cardsforalltime = localStorage.getItem('day')?.split(';')[2] ?? undefined;
 let taps = localStorage.getItem('day')?.split(';')[1] ?? 0;
 let day = localStorage.getItem('day')?.split(';')[0] ?? 8; // 8 это если чувак никогда
 //                                                                до этого не брал
+function calculateChances(cards, sum) {
+    const chances = {};
+    for (const i in cards) {
+        console.log(i + " = " + Math.ceil(10000*cards[i]/sum)/100 + "%")
+    }
+}
 function countCards(cards) {
     let countedCards;
+    let sum = 0;
     // if user havent ever picked cards
     if (cardsforalltime === undefined) {
         countedCards = {};
@@ -26,7 +33,11 @@ function countCards(cards) {
     for (const i of cardsfortoday) {
         countedCards[i] = countedCards[i] ? countedCards[i] + 1 : 1;
     }
+    for (const i in countedCards) {
+        sum += countedCards[i];
+    }
     cardsforalltime = JSON.stringify(countedCards);
+    calculateChances(countedCards, sum);
     return countedCards;
 }
 const formateTime = (h, m, s) => {

@@ -631,10 +631,26 @@ li .button:hover {
             display: none;
         }
     }
+    #buttons * {
+        border-left: 0;
+        border-right: 0;
+    }
+    li#lefty {
+        border-left: 0;
+    }
     header #maininfo #otherstuff h2 {
         font-size: 100%;
         width: 300px;
         margin: 0 auto;
+    }
+    div#background {
+        border-top: 0;
+    }
+    footer #socials * {
+        filter: drop-shadow(0px 0px 0px rgba(0, 0, 0, 0));
+        &:hover {
+             filter: brightness(0.7) contrast(2);
+        }
     }
 }
 /* pc compability */

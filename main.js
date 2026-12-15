@@ -23,6 +23,7 @@ function changetoEmoji(setback) {
         }
     })
 }
+
 function compabilityResize() {
     if (innerWidth > 700) {
         changetoEmoji(true);
@@ -32,7 +33,7 @@ function compabilityResize() {
     } else {
         changetoEmoji(false);
         if (window.location.pathname != '/news/') {
-            a(document.querySelector('#about'), socials);
+            a(document.querySelector('footer'), socials);
         }
     }
 }

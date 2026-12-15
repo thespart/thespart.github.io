@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="500"
+   height="500"
+   viewBox="0 0 132.29166 132.29167"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="movie.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="0.7046647"
+     inkscape:cx="396.64254"
+     inkscape:cy="447.73067"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="198.67606"
+       y="415.8006"
+       width="527.91064"
+       height="429.99173"
+       id="rect5" />
+    <inkscape:path-effect
+       effect="powerstroke"
+       message=""
+       id="path-effect5"
+       is_visible="true"
+       lpeversion="1.3"
+       scale_width="1"
+       interpolator_type="CubicBezierJohan"
+       interpolator_beta="0.2"
+       start_linecap_type="zerowidth"
+       end_linecap_type="zerowidth"
+       offset_points="13,0.32289307"
+       linejoin_type="extrp_arc"
+       miter_limit="4"
+       not_jump="false"
+       sort_points="true" />
+    <inkscape:path-effect
+       effect="powerstroke"
+       message=""
+       id="path-effect2"
+       is_visible="true"
+       lpeversion="1.3"
+       scale_width="1"
+       interpolator_type="CubicBezierJohan"
+       interpolator_beta="0.2"
+       start_linecap_type="zerowidth"
+       end_linecap_type="zerowidth"
+       offset_points="13,0.32289307"
+       linejoin_type="extrp_arc"
+       miter_limit="4"
+       not_jump="false"
+       sort_points="true" />
+    <inkscape:path-effect
+       effect="fill_between_many"
+       method="bsplinespiro"
+       autoreverse="false"
+       close="false"
+       join="false"
+       linkedpaths="#path2,0,1"
+       id="path-effect3"
+       is_visible="true"
+       lpeversion="0" />
+  </defs>
+  <g
+     inkscape:label="Слой 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       inkscape:original-d="M 0,0"
+       inkscape:path-effect="#path-effect3"
+       d="m 20.651074,101.378 -10.1378,76.22124 26.65866,-16.14539 -3.754742,24.40582 c 0,0 0,12.76612 19.149179,14.64349 19.149179,1.87737 113.393169,12.01517 113.393169,12.01517 0,0 14.26802,-0.37547 17.64728,-11.26422 3.37927,-10.88875 12.39065,-91.24021 12.39065,-91.24021 0,0 0.75095,-11.639691 -13.89254,-13.517063 C 167.46144,94.619468 65.33249,78.849558 65.33249,78.849558 c 0,0 -10.88875,5.632111 -12.766119,11.639695 -1.87737,6.007584 -1.87737,6.007584 -1.87737,6.007584 L 24.030341,78.098609 Z"
+       id="path3"
+       style="fill:#a52a2a"
+       transform="matrix(0.69231847,0,0,0.69231847,-5.4011637,-32.986246)" />
+    <path
+       style="fill:#a52a2a;fill-rule:nonzero;stroke:none;stroke-width:0.1;stroke-linejoin:round;paint-order:stroke fill markers"
+       d="m 20.651074,101.378 -10.1378,76.22124 26.65866,-16.14539 -3.754742,24.40582 c 0,0 0,12.76612 19.149179,14.64349 19.149179,1.87737 113.393169,12.01517 113.393169,12.01517 0,0 14.26802,-0.37547 17.64728,-11.26422 3.37927,-10.88875 12.39065,-91.24021 12.39065,-91.24021 0,0 0.75095,-11.639691 -13.89254,-13.517063 C 167.46144,94.619468 65.33249,78.849558 65.33249,78.849558 c 0,0 -10.88875,5.632111 -12.766119,11.639695 -1.87737,6.007584 -1.87737,6.007584 -1.87737,6.007584 L 24.030341,78.098609 Z"
+       id="path2"
+       inkscape:path-effect="#path-effect2"
+       inkscape:original-d="m 20.651074,101.378 -10.1378,76.22124 26.65866,-16.14539 -3.754742,24.40582 c 0,0 0,12.76612 19.149179,14.64349 19.149179,1.87737 113.393169,12.01517 113.393169,12.01517 0,0 14.26802,-0.37547 17.64728,-11.26422 3.37927,-10.88875 12.39065,-91.24021 12.39065,-91.24021 0,0 0.75095,-11.639691 -13.89254,-13.517063 C 167.46144,94.619468 65.33249,78.849558 65.33249,78.849558 c 0,0 -10.88875,5.632111 -12.766119,11.639695 -1.87737,6.007584 -1.87737,6.007584 -1.87737,6.007584 L 24.030341,78.098609 Z"
+       inkscape:linked-fill="path3"
+       transform="matrix(0.69231847,0,0,0.69231847,-5.4011637,-32.986246)" />
+    <path
+       style="fill:#ca3333;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-width:0.1;stroke-linejoin:round;paint-order:stroke fill markers"
+       d="m 20.651074,101.378 -10.1378,76.22124 26.65866,-16.14539 -3.754742,24.40582 c 0,0 0,12.76612 19.149179,14.64349 19.149179,1.87737 113.393169,12.01517 113.393169,12.01517 0,0 14.26802,-0.37547 17.64728,-11.26422 3.37927,-10.88875 12.39065,-91.24021 12.39065,-91.24021 0,0 0.75095,-11.639691 -13.89254,-13.517063 C 167.46144,94.619468 65.33249,78.849558 65.33249,78.849558 c 0,0 -10.88875,5.632111 -12.766119,11.639695 -1.87737,6.007584 -1.87737,6.007584 -1.87737,6.007584 L 24.030341,78.098609 Z"
+       id="path4"
+       inkscape:path-effect="#path-effect5"
+       inkscape:original-d="m 20.651074,101.378 -10.1378,76.22124 26.65866,-16.14539 -3.754742,24.40582 c 0,0 0,12.76612 19.149179,14.64349 19.149179,1.87737 113.393169,12.01517 113.393169,12.01517 0,0 14.26802,-0.37547 17.64728,-11.26422 3.37927,-10.88875 12.39065,-91.24021 12.39065,-91.24021 0,0 0.75095,-11.639691 -13.89254,-13.517063 C 167.46144,94.619468 65.33249,78.849558 65.33249,78.849558 c 0,0 -10.88875,5.632111 -12.766119,11.639695 -1.87737,6.007584 -1.87737,6.007584 -1.87737,6.007584 L 24.030341,78.098609 Z"
+       inkscape:linked-fill="path3"
+       transform="matrix(0.61383977,0,0,0.58789054,0.10296243,-19.891565)" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.18317593,0,0,0.18317593,-6.7009017,-31.946455)"
+       id="text5"
+       style="font-stretch:condensed;font-size:240px;line-height:0.9;font-family:Impact;-inkscape-font-specification:'Impact Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);fill:#d86464;fill-opacity:1;stroke-width:0.377953;stroke-linejoin:round;paint-order:stroke fill markers"><tspan
+         x="198.67578"
+         y="614.06052"
+         id="tspan1">.mov</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-stretch:condensed;font-size:63.5px;line-height:0.9;font-family:Impact;-inkscape-font-specification:'Impact Condensed';text-align:start;writing-mode:lr-tb;direction:ltr;text-anchor:start;fill:#d86464;fill-opacity:1;stroke-width:0.1;stroke-linejoin:round;paint-order:stroke fill markers"
+       x="274.47156"
+       y="81.853355"
+       id="text6"><tspan
+         sodipodi:role="line"
+         id="tspan5"
+         style="stroke-width:0.1"
+         x="274.47156"
+         y="81.853355"></tspan></text>
+  </g>
+</svg>

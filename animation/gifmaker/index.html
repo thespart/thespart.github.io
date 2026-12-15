@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="gifmaker.js"></script>
+    <link rel="icon" href="./content/favicongif.png">
+    <title>make your own GIF!</title>
+</head>
+<style>
+    html {
+        background: radial-gradient(black, rgb(31, 31, 31));
+    }
+    .button:hover {
+        filter: brightness(1.2);
+    }
+    #okno {
+        width: 300px;
+        height: 50px;
+        position: absolute;
+        display: flex;
+        left: 0%;
+        top: 0%;
+    }
+    a {
+        display: inline-block;
+        height: 30px;
+        width: 30px;
+        text-decoration: none;
+        color: rgba(0, 0, 0, 1);
+        font-size: 25px;
+        margin-right: 0 !important;
+        text-align: center;
+    }
+    a:nth-last-child(1) {
+        color: transparent;
+        text-shadow: 0 0 0 black;
+        font-size: 20px;
+    }
+    h1 {
+        display: inline-block;
+        width: 100%;
+        height: auto;
+        margin: 0;
+        padding-top: 10px;
+        padding-bottom: 12px;
+        color: rgba(0, 0, 0, 0.5);
+        background-color: rgb(123, 124, 124);
+        text-align: center;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 20px;
+        letter-spacing: -0.5px;
+    }
+    .kul {
+        background-color: rgb(160, 162, 163);
+        padding: 3px;
+        margin: 3px;
+        background-image: linear-gradient(to bottom, rgb(160, 162, 163) 0%, rgb(160, 162, 163) 100%), linear-gradient(to bottom, rgb(123, 124, 124) 0%, rgb(123, 124, 124) 100%);
+        background-clip: content-box, padding-box;
+        border: 3px solid rgb(160, 162, 163);
+    }
+    main {
+        width: 900px;
+        height: 600px;
+        background-color: rgb(160, 162, 163);
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        box-shadow: 0px 0px 20px 10px black;
+    }
+    #sections {
+        display: flex;
+        width: 100%;
+        height: 100%;
+        & #left {
+            margin: 10px;
+            width: 70%;
+        }
+        & #right {
+            margin: 10px;
+            width: 30%;
+        }
+    }
+
+    @media (max-width: 900px) {
+        main {
+            height: 100%;
+            width: 100%;
+        }
+    }
+</style>
+<body>
+    <main class="kul">
+        <h1>gifmaker proffessional 8</h1>
+        <div id="sections">
+            <section id="left">
+                <div id="mainscreen">
+                    <canvas width="500" height="500"></canvas>
+                </div>
+                <ul id="buttons">
+                    <input id="bg" type="file">import background</button>
+                    <input id="char" type="file">import character</button>
+                    <button id="play" type="button">play</button>
+                    <button id="stop" type="button">stop</button>
+                    <button type="button">download</button>
+                </ul>
+            </section>
+            <section id="right">
+                <p id="frames"></p>
+                <div id="sliders">
+                    <input type="range" min="-250" max="250" id="hatdx">
+                    <input type="range" min="-250" max="250" id="hatdy" value="70">
+                    <input type="range" min="-250" max="250" id="chardx">
+                    <input type="range" min="-250" max="250" id="chardy">
+                    <input type="range" min="0.5" max="2" value="1" step="0.01" id="scalehat">
+                    <input type="range" min="0.5" max="2" value="1" step="0.01" id="scalechar">
+                </div>
+            </section>
+        </div>
+        <div id="okno">
+            <a class="kul button" href="/animation/gif.html">↩</a>
+            <a class="kul button" href="/">🏠</a>            
+        </div>
+    </main>
+</body>
+</html>

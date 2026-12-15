@@ -91,6 +91,7 @@ function addColumn(content, i) {
     stuffColumn.appendChild(elementli);
 }
 // GETTING ALL THE FUCKIN GIZ
+// sorting .gif and .webp formats
 const preview = [];
 getImages("gif", [1,2,3,4,5,6,7,8,9,10,11,12,13,14,17,19,20,21]).forEach(el => preview.push(el));
 getImages("webp", [15,16,18,22]).forEach(el => preview.push(el));

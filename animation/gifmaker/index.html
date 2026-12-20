@@ -2,17 +2,22 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <script defer src="gifmaker.js"></script>
+    <!--<meta name="viewport" content="width=device-width, initial-scale=1.0">-->
     <link rel="icon" href="./content/favicongif.png">
+
     <title>make your own GIF!</title>
 </head>
 <style>
+    
     html {
         background: radial-gradient(black, rgb(31, 31, 31));
     }
+    .button {
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    }
     .button:hover {
         filter: brightness(1.2);
+        cursor: pointer;
     }
     #okno {
         width: 300px;
@@ -75,53 +80,94 @@
         height: 100%;
         & #left {
             margin: 10px;
-            width: 70%;
+            margin-right: 0;
+            width: 500px;
         }
         & #right {
             margin: 10px;
-            width: 30%;
+            width: 370px;
         }
     }
-
+    #sliders {
+        width: 100%;
+        height: 494px;
+        border: none;
+        margin: 0;
+        & input {
+            width: calc(50% - 6px);
+            height: 22%;
+        }
+    }
+    #buttons {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        height: 37px;
+        background-color: rgb(123, 124, 124);
+        input[type="file"] {
+            display: none;
+        }
+        input[type="image"] {
+            width: 23px;
+        }
+        & label {
+            color: rgba(0, 0, 0, 0.8);
+            width: 100%;
+            font-size: 18px;
+            text-align: center;
+            padding: 0 10px;
+        }
+    }
     @media (max-width: 900px) {
         main {
             height: 100%;
             width: 100%;
         }
+        canvas {
+            width: 100%;
+            height: 100%;
+        }
     }
 </style>
 <body>
     <main class="kul">
-        <h1>gifmaker proffessional 8</h1>
+        <h1>gifmaker proffessional 8 (demo)</h1>
         <div id="sections">
             <section id="left">
                 <div id="mainscreen">
                     <canvas width="500" height="500"></canvas>
                 </div>
                 <ul id="buttons">
-                    <input id="bg" type="file">import background</button>
-                    <input id="char" type="file">import character</button>
-                    <button id="play" type="button">play</button>
-                    <button id="stop" type="button">stop</button>
-                    <button type="button">download</button>
+                    <label for="bg" class="kul button">import BG</label>
+                    <input id="bg" type="file"></button>
+                    <label for="char" class="kul button">import CHARACTER</label>
+                    <input id="char" type="file"></button>
+                    <input type="image" src="/animation/content/play.svg" id="play" class="kul button" type="button">
+                    <input type="image" src="/animation/content/stop.svg" id="stop" class="kul button" type="button">
+                    <input type="image" src="/animation/content/download.svg" type="button" class="kul button" id="download">
                 </ul>
             </section>
             <section id="right">
-                <p id="frames"></p>
-                <div id="sliders">
+                <div class="kul" id="sliders">
+                    <h1>hat XY</h1>
                     <input type="range" min="-250" max="250" id="hatdx">
                     <input type="range" min="-250" max="250" id="hatdy" value="70">
+                    <h1>Character XY</h1>
                     <input type="range" min="-250" max="250" id="chardx">
                     <input type="range" min="-250" max="250" id="chardy">
+                    <h1>Character/hat SCALE </h1>
                     <input type="range" min="0.5" max="2" value="1" step="0.01" id="scalehat">
                     <input type="range" min="0.5" max="2" value="1" step="0.01" id="scalechar">
                 </div>
+                <h1>you can drag hat/character!</h1>
             </section>
         </div>
         <div id="okno">
             <a class="kul button" href="/animation/gif.html">↩</a>
-            <a class="kul button" href="/">🏠</a>            
+            <a class="kul button" href="/animation/">🏠</a>            
         </div>
     </main>
+    <script type="module" src="gifmaker.js"></script>
 </body>
 </html>

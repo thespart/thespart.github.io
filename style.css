@@ -276,7 +276,10 @@ body main #rightpart #about {
 }
 #event {
     height: 200px;
-    background: radial-gradient(rgb(154, 201, 160) 10%, rgb(55, 71, 57));
+    background: url('/content/event.webp');
+    background-repeat:no-repeat;
+    background-position: center center;
+    object-fit: cover;
     border: #ffdd46 solid 2px;
     border-top: none;
     box-shadow: 0 5px 5px rgba(0, 0, 0, 0.25);

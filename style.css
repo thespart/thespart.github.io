@@ -595,7 +595,7 @@ li .button:hover {
 @media (max-width: 700px) {
     #leftpart.games div {
         & div h1 {
-            display: none;
+            display: none !important;
         }
         & li button {
             width: 100%;
